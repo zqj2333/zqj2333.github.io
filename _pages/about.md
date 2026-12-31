@@ -29,7 +29,7 @@ Selected Publications
 
 * **Qijun Zhang**, Jingchen Zhu, Chen Zhang, Zixiao Chen, Yiqi Chen, Mengming Li, Guangyu Sun, Cheng Zhang, Zhe Zhou, and Zhiyao Xie, "Beyond Linear Scaling for LLM Training on Wafer-Scale GPUs"&nbsp;[[PDF]](/files/HALO.pdf). In *IEEE/ACM International Symposium on Microarchitecture* (**MICRO 2026**).
 
-* **Qijun Zhang**, Chen Zhang, Zhuoshan Zhou, Haibo Wang, Zhe Zhou, Zhipeng Tu, Guangyu Sun, Zhiyao Xie, Yijia Diao, Zhigang Ji, Jingwen Leng, Guanghui He, and Minyi Guo, "Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs"&nbsp;[[PDF]](/files/DySHARP.pdf). In *53rd Annual International Symposium on Computer Architecture* (**ISCA 2026**).
+* **Qijun Zhang**, Chen Zhang, Zhuoshan Zhou, Haibo Wang, Zhe Zhou, Zhipeng Tu, Guangyu Sun, Zhiyao Xie, Yijia Diao, Zhigang Ji, Jingwen Leng, Guanghui He, and Minyi Guo, "Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs"&nbsp;[[PDF]](/files/DySHARP.pdf). In *53rd Annual International Symposium on Computer Architecture* (**ISCA 2026**) *(Extended Version)*.
 
 * **Qijun Zhang**, Yao Lu, Shang Liu, Mengming Li, Chen Zhang, Dongbo Wang, and Zhiyao Xie, "G-Power: Architecture-level GPU Power Modeling with Aggregated Knowledge Foundations from Known GPUs"&nbsp;[[PDF]](/files/G-Power.pdf). In *ACM/IEEE Design Automation Conference* (**DAC 2026**).
 
