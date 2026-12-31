@@ -27,31 +27,31 @@ Selected Publications
 ======
 * **Qijun Zhang**, Yao Lu, Yanqin Li, Mengming Li, Wenkai Li, Shang Liu, Andrea Mondelli, and Zhiyao Xie, "UnifyPower: A Unified Framework of Architecture-Level Power Model for Processors". In *Asia and South Pacific Design Automation Conference* (**ASP-DAC 2027**).
 
-* **Qijun Zhang**, Jingchen Zhu, Chen Zhang, Zixiao Chen, Yiqi Chen, Mengming Li, Guangyu Sun, Cheng Zhang, Zhe Zhou, and Zhiyao Xie, "Beyond Linear Scaling for LLM Training on Wafer-Scale GPUs". In *IEEE/ACM International Symposium on Microarchitecture* (**MICRO 2026**).
+* **Qijun Zhang**, Jingchen Zhu, Chen Zhang, Zixiao Chen, Yiqi Chen, Mengming Li, Guangyu Sun, Cheng Zhang, Zhe Zhou, and Zhiyao Xie, "Beyond Linear Scaling for LLM Training on Wafer-Scale GPUs"&nbsp;[[PDF]](/files/HALO.pdf). In *IEEE/ACM International Symposium on Microarchitecture* (**MICRO 2026**).
 
-* **Qijun Zhang**, Chen Zhang, Zhuoshan Zhou, Haibo Wang, Zhe Zhou, Zhipeng Tu, Guangyu Sun, Zhiyao Xie, Yijia Diao, Zhigang Ji, Jingwen Leng, Guanghui He, and Minyi Guo, "Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs". In *53rd Annual International Symposium on Computer Architecture* (**ISCA 2026**).
+* **Qijun Zhang**, Chen Zhang, Zhuoshan Zhou, Haibo Wang, Zhe Zhou, Zhipeng Tu, Guangyu Sun, Zhiyao Xie, Yijia Diao, Zhigang Ji, Jingwen Leng, Guanghui He, and Minyi Guo, "Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs"&nbsp;[[PDF]](/files/DySHARP.pdf). In *53rd Annual International Symposium on Computer Architecture* (**ISCA 2026**).
 
-* **Qijun Zhang**, Yao Lu, Shang Liu, Mengming Li, Chen Zhang, Dongbo Wang, and Zhiyao Xie, "G-Power: Architecture-level GPU Power Modeling with Aggregated Knowledge Foundations from Known GPUs". In *ACM/IEEE Design Automation Conference* (**DAC 2026**).
+* **Qijun Zhang**, Yao Lu, Shang Liu, Mengming Li, Chen Zhang, Dongbo Wang, and Zhiyao Xie, "G-Power: Architecture-level GPU Power Modeling with Aggregated Knowledge Foundations from Known GPUs"&nbsp;[[PDF]](/files/G-Power.pdf). In *ACM/IEEE Design Automation Conference* (**DAC 2026**).
 
-* Chen Zhang, **Qijun Zhang†**, Zhuoshan Zhou, Yijia Diao, Haibo Wang, Zhe Zhou, Zhipeng Tu, Zhiyao Li, Guangyu Sun, Zhuoran Song, Zhigang Ji, Jingwen Leng, and Minyi Guo, "Towards Compute-Aware In-Switch Computing for LLMs Tensor-Parallelism on Multi-GPU Systems". In *32nd International Symposium on High Performance Computer Architecture* (**HPCA 2026**). **(† Corresponding Author)**
+* Chen Zhang, **Qijun Zhang†**, Zhuoshan Zhou, Yijia Diao, Haibo Wang, Zhe Zhou, Zhipeng Tu, Zhiyao Li, Guangyu Sun, Zhuoran Song, Zhigang Ji, Jingwen Leng, and Minyi Guo, "Towards Compute-Aware In-Switch Computing for LLMs Tensor-Parallelism on Multi-GPU Systems"&nbsp;[[PDF]](/files/CAIS.pdf). In *32nd International Symposium on High Performance Computer Architecture* (**HPCA 2026**). **(† Corresponding Author)**
 
-* **Qijun Zhang**, Shang Liu, Yao Lu, Mengming Li, and Zhiyao Xie, "ReadyPower: A Reliable, Interpretable, and Handy Architectural Power Model Based on Analytical Framework". In *Asia and South Pacific Design Automation Conference* (**ASP-DAC 2026**).
+* **Qijun Zhang**, Shang Liu, Yao Lu, Mengming Li, and Zhiyao Xie, "ReadyPower: A Reliable, Interpretable, and Handy Architectural Power Model Based on Analytical Framework"&nbsp;[[PDF]](/files/ReadyPower.pdf). In *Asia and South Pacific Design Automation Conference* (**ASP-DAC 2026**).
 
-* **Qijun Zhang**, Yao Lu, Mengming Li, Shang Liu, and Zhiyao Xie, "ArchPower: Dataset for Architecture-Level Power Modeling of Modern CPU Design". In *39th Annual Conference on Neural Information Processing Systems* (**NeurIPS 2025**).
+* **Qijun Zhang**, Yao Lu, Mengming Li, Shang Liu, and Zhiyao Xie, "ArchPower: Dataset for Architecture-Level Power Modeling of Modern CPU Design"&nbsp;[[PDF]](/files/ArchPower.pdf). In *39th Annual Conference on Neural Information Processing Systems* (**NeurIPS 2025**).
 
-* **Qijun Zhang**, Yao Lu, Mengming Li, and Zhiyao Xie, "AutoPower: Automated Few-Shot Architecture-Level Power Modeling by Power Group Decoupling". In *ACM/IEEE Design Automation Conference* (**DAC 2025**).
+* **Qijun Zhang**, Yao Lu, Mengming Li, and Zhiyao Xie, "AutoPower: Automated Few-Shot Architecture-Level Power Modeling by Power Group Decoupling"&nbsp;[[PDF]](/files/AutoPower.pdf). In *ACM/IEEE Design Automation Conference* (**DAC 2025**).
 
-* Mengming Li\*, **Qijun Zhang**\*, Yongqing Ren, and Zhiyao Xie, "Integrating Prefetcher Selection with Dynamic Request Allocation Improves Prefetching Efficiency". In *31st IEEE International Symposium on High-Performance Computer Architecture* (**HPCA 2025**). **(\* Equal Contribution)**
+* Mengming Li\*, **Qijun Zhang**\*, Yongqing Ren, and Zhiyao Xie, "Integrating Prefetcher Selection with Dynamic Request Allocation Improves Prefetching Efficiency"&nbsp;[[PDF]](/files/Alecto.pdf). In *31st IEEE International Symposium on High-Performance Computer Architecture* (**HPCA 2025**). **(\* Equal Contribution)**
 
-* **Qijun Zhang**, Mengming Li, Andrea Mondelli, and Zhiyao Xie, "An Architecture-Level CPU Modeling Framework for Power and Other Design Qualities". In *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems* (**TCAD**), 2025.
+* **Qijun Zhang**, Mengming Li, Andrea Mondelli, and Zhiyao Xie, "An Architecture-Level CPU Modeling Framework for Power and Other Design Qualities"&nbsp;[[PDF]](/files/PANDA-TCAD.pdf). In *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems* (**TCAD**), 2025.
 
-* **Qijun Zhang**, Mengming Li, Yao Lu, and Zhiyao Xie, "FirePower: Towards a Foundation with Generalizable Knowledge for Architecture-Level Power Modeling". In *Asia and South Pacific Design Automation Conference* (**ASP-DAC 2025**).
+* **Qijun Zhang**, Mengming Li, Yao Lu, and Zhiyao Xie, "FirePower: Towards a Foundation with Generalizable Knowledge for Architecture-Level Power Modeling"&nbsp;[[PDF]](/files/FirePower.pdf). In *Asia and South Pacific Design Automation Conference* (**ASP-DAC 2025**).
 
-* **Qijun Zhang**, and Zhiyao Xie, "Pointer: An Energy-Efficient ReRAM-based Point Cloud Recognition Accelerator with Inter-layer and Intra-layer Optimizations". In *Asia and South Pacific Design Automation Conference* (**ASP-DAC 2025**).
+* **Qijun Zhang**, and Zhiyao Xie, "Pointer: An Energy-Efficient ReRAM-based Point Cloud Recognition Accelerator with Inter-layer and Intra-layer Optimizations"&nbsp;[[PDF]](/files/Pointer.pdf). In *Asia and South Pacific Design Automation Conference* (**ASP-DAC 2025**).
 
-* Yao Lu\*, **Qijun Zhang**\*, and Zhiyao Xie, "Unleashing Flexibility of ML-based Power Estimators Through Efficient Development Strategies". In *ACM/IEEE International Symposium on Low Power Electronics and Design* (**ISLPED 2024**). **Best Paper Nomination**. **(\* Equal Contribution)**
+* Yao Lu\*, **Qijun Zhang**\*, and Zhiyao Xie, "Unleashing Flexibility of ML-based Power Estimators Through Efficient Development Strategies"&nbsp;[[PDF]](/files/AgileDev.pdf). In *ACM/IEEE International Symposium on Low Power Electronics and Design* (**ISLPED 2024**). **Best Paper Nomination**. **(\* Equal Contribution)**
 
-* **Qijun Zhang**, Shiyu Li, Guanglei Zhou, Jingyu Pan, Chen-Chia Chang, Yiran Chen, and Zhiyao Xie, "PANDA: Architecture-Level Power Evaluation by Unifying Analytical and Machine Learning Solutions". In *IEEE/ACM International Conference on Computer Aided Design* (**ICCAD 2023**).
+* **Qijun Zhang**, Shiyu Li, Guanglei Zhou, Jingyu Pan, Chen-Chia Chang, Yiran Chen, and Zhiyao Xie, "PANDA: Architecture-Level Power Evaluation by Unifying Analytical and Machine Learning Solutions"&nbsp;[[PDF]](/files/PANDA.pdf). In *IEEE/ACM International Conference on Computer Aided Design* (**ICCAD 2023**).
 
 Honors and Awards
 ======
